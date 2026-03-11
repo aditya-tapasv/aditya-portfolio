@@ -1,0 +1,20 @@
+.ai-section {
+  padding: 100px 0;
+}
+
+@media screen and (max-width: 900px) {
+  .ai-container {
+    flex-direction: column;
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .ai-text-content {
+    max-width: 100% !important;
+    margin-bottom: 50px;
+  }
+
+  .ai-text-content h2 {
+    font-size: 3rem !important;
+  }
+}
