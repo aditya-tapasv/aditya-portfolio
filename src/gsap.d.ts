@@ -1,4 +1,4 @@
-declare module "gsap-trial/SplitText" {
+declare module "gsap/SplitText" {
     export class SplitText {
         constructor(...args: any[]);
         chars: any;
@@ -7,7 +7,7 @@ declare module "gsap-trial/SplitText" {
         revert(): void;
     }
 }
-declare module "gsap-trial/ScrollSmoother" {
+declare module "gsap/ScrollSmoother" {
     export class ScrollSmoother {
         constructor(...args: any[]);
         static create(vars: any): ScrollSmoother;
